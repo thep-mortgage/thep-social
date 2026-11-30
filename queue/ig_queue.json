@@ -142,5 +142,19 @@
     "ig_media_id": "",
     "permalink": "",
     "note": ""
+  },
+  {
+    "id": "2026-12-09-2000-stress-test",
+    "at_utc": "2026-12-10T02:00:00Z",
+    "at_calgary": "2026-12-09 20:00",
+    "type": "IMAGE",
+    "media": [
+      "https://thep-mortgage.github.io/thep-social/media/2026-12-09-2000-stress-test/01.jpg"
+    ],
+    "caption": "Thanh toán mỗi tháng thấy vừa sức. Sao lender vẫn có thể nói không?\n\nCó một khác biệt giữa mortgage payment bạn thấy trên calculator và cách lender đánh giá khả năng trả nợ.\n\nPayment ước tính giúp lập ngân sách. Còn lender tính payment ở qualifying rate (stress test, thường cao hơn lãi suất hợp đồng), rồi cộng thêm property tax, heating, condo fee và các khoản nợ khác vào debt ratios (GDS/TDS). Income cũng phải được chứng minh theo cách lender chấp nhận. Vì vậy, chỉ biết payment dự kiến là chưa đủ để suy ra khả năng qualify.\n\nNếu tính mua nhà tại Alberta, mình khuyên kiểm income evidence, obligations và cash buffer trước khi chốt mức giá tìm nhà. Các điều kiện thực tế phụ thuộc hồ sơ và lender.\n\nLink liên hệ ở bio @thepcapital hoặc gọi 403-888-8761. Không gửi hồ sơ hoặc thông tin tài chính cá nhân ở phần bình luận.\n\nThông tin chung, không phải cam kết financing. Mọi khoản vay cần lender review.\n\nDương (Pacey) · Mortgage Associate\nThe P Capital Inc. | Mortgage Connection Ltd.",
+    "status": "pending",
+    "ig_media_id": "",
+    "permalink": "",
+    "note": ""
   }
 ]
