@@ -1,0 +1,18 @@
+name: Kiem token IG hang tuan
+on:
+  schedule:
+    - cron: "0 15 * * 1"   # thu Hai 15:00 UTC = 08:00 Calgary
+  workflow_dispatch: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kiem token
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+        run: python publish_ig.py --check-token
