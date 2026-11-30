@@ -80,5 +80,22 @@
     "ig_media_id": "",
     "permalink": "",
     "note": ""
+  },
+  {
+    "id": "2026-12-05-2000-r06-rental-income",
+    "at_utc": "2026-12-06T02:00:00Z",
+    "at_calgary": "2026-12-05 20:00",
+    "type": "CAROUSEL",
+    "media": [
+      "https://thep-mortgage.github.io/thep-social/media/2026-12-05-2000-r06-rental-income/01.jpg",
+      "https://thep-mortgage.github.io/thep-social/media/2026-12-05-2000-r06-rental-income/02.jpg",
+      "https://thep-mortgage.github.io/thep-social/media/2026-12-05-2000-r06-rental-income/03.jpg",
+      "https://thep-mortgage.github.io/thep-social/media/2026-12-05-2000-r06-rental-income/04.jpg"
+    ],
+    "caption": "Mua nhà có suite cho thuê, hoặc đã có một căn rental, và đang tính sức mua tại Alberta? Đừng mặc định toàn bộ tiền thuê hàng tháng sẽ được cộng nguyên vào income dùng để qualify mortgage.\n\nTùy lender và loại hồ sơ, rental income có thể được xem xét theo những phương pháp khác nhau, đồng thời lender còn xem chi phí và nghĩa vụ nợ liên quan tới property. Vì vậy, tổng rent thu vào không tự động bằng số income được chấp nhận để qualify.\n\nTrước khi tự tính sức mua từ tiền thuê, hãy kiểm cách lender xử lý rental income cho cấu trúc thực tế của mình. Save để tránh tính nhầm.\n\nDương Vũ (Pacey) · Mortgage Associate\nThe P Capital Inc. | Mortgage Connection Ltd.\nPhục vụ Alberta. Thông tin chung; không phải cam kết duyệt vay.",
+    "status": "pending",
+    "ig_media_id": "",
+    "permalink": "",
+    "note": ""
   }
 ]
